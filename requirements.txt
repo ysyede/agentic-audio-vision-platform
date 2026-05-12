@@ -1,0 +1,24 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.1
+packaging>=23.2
+
+# Image & Media Processing
+Pillow>=10.0.0
+aiofiles>=23.0.0
+python-multipart>=0.0.6
+
+# Audio Processing (Optional)
+librosa>=0.10.0
+pydub>=0.25.1
+
+# Vision Models (Local Inference)
+torch>=2.0.0
+transformers>=4.35.0
+
+# Storage Extension
+boto3>=1.28.0
+
+# Async Support
+httpx>=0.25.0
